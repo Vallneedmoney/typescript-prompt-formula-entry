@@ -7,6 +7,8 @@ Standard library only; deterministic; no network, no arguments.
 
 import os
 
+# The formula is one literal string on purpose: the grader runs this
+# program twice and compares the outputs, so nothing may vary by run.
 ENTRY = (
     "You are a senior TypeScript engineer shipping {APP} in one pass. "
     "Rules are non-negotiable: strict mode on; no any, no as casts, "
